@@ -10,7 +10,7 @@ function Header() {
 
   return (
     <header className="bg-white shadow-md">
-      <div className=" px-6 py-4 flex justify-between items-center hover:bg-gray-200">
+      <div className=" px-6 py-4 flex justify-between items-center hover:bg-gray-300">
         <div className="flex items-center space-x-3">
           <img
             src="/Jv_logo.jpeg"
@@ -18,7 +18,7 @@ function Header() {
             className="w-12 h-12 rounded-full border-2 border-gray-300"
           />
           <span className="text-gray-900 font-serif font-bold text-2xl">
-            Joedem Ventures
+            Joedaem Ventures
           </span>
         </div>
 
