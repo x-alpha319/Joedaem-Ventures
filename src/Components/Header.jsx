@@ -24,16 +24,21 @@ function Header() {
 
         <nav className="hidden md:flex items-center space-x-6 text-gray-700 font-semibold">
           <ul className="flex space-x-6 items-center">
-            {["Home", "About", "Contact"].map((link) => (
-              <li key={link}>
+            {[
+              { name: "Home", path: "/" },
+              { name: "About", path: "/about" },
+              { name: "Contact", path: "/contact" },
+            ].map((link) => (
+              <li key={link.name}>
                 <a
-                  href="#"
+                  href={link.path}
                   className="px-4 py-2 rounded-md hover:bg-blue-100 hover:text-blue-700 transition-colors duration-200"
                 >
-                  {link}
+                  {link.name}
                 </a>
               </li>
             ))}
+
             <li>
               <input
                 type="text"
@@ -59,17 +64,21 @@ function Header() {
       {isOpen && (
         <div className="md:hidden bg-white px-6 pb-4">
           <ul className="flex flex-col space-y-3 text-gray-700 font-semibold">
-            {["Home", "About", "Contact"].map((link) => (
-              <li key={link}>
+            {[
+              { name: "Home", path: "/" },
+              { name: "About", path: "/about" },
+              { name: "Contact", path: "/contact" },
+            ].map((link) => (
+              <li key={link.name}>
                 <a
-                  href="#"
-                  className="block px-4 py-2 rounded-md hover:bg-blue-100 hover:text-blue-700 transition-colors duration-200"
-                  onClick={() => setIsOpen(false)} // close menu on click
+                  href={link.path}
+                  className="px-4 py-2 rounded-md hover:bg-blue-100 hover:text-blue-700 transition-colors duration-200"
                 >
-                  {link}
+                  {link.name}
                 </a>
               </li>
             ))}
+
             <li>
               <input
                 type="text"

@@ -13,6 +13,7 @@ import {
   PanelTop,
   ScrollText,
 } from "lucide-react";
+import { Link } from "react-router-dom";
 const Body = () => {
   const cardRef = useRef(null);
 
@@ -461,7 +462,9 @@ const Body = () => {
               href="#contact"
               className="group relative inline-block px-10 py-4 rounded-full font-semibold text-white bg-gradient-to-r from-lime-500 to-green-600 bg-[length:200%_200%] animate-gradient shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-500 ease-out overflow-hidden"
             >
-              <span className="relative z-10">Contact Us</span>
+              <Link to="/Contact">
+                <span className="relative z-10">Contact Us</span>
+              </Link>
               <div className="absolute inset-0 bg-gradient-to-r from-green-600 to-lime-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             </a>
           </div>
